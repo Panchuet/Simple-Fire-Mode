@@ -1,5 +1,5 @@
 # SimpleFireMode.lua
-This script lets players toggle a weapon between Full-Auto and Semi-Auto firing modes.
+This script lets players toggle a weapon between a Full-Auto Mode and a Semi-Auto Mode.
 
 ## Step 1: Component Setup
 1. Select the main (root) game object of your weapon in Unity
